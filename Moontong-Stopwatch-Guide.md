@@ -11,14 +11,14 @@
 "/150/296">
 </p>
 
-                                                                     Light Mode (Default Background)
+                                                             Light Mode (Default Background)
 
 <p align="center">
   <img width="150" height="296" src="https://github.com/JoshuaPadayao/Moontong-Underpaid-Devs/blob/shaw/ssnight.png?raw=true
 "/150/296">
 </p>
 
-                                                                               Dark Mode
+                                                                 Dark Mode
 
 
 ## **Soundtrack**
