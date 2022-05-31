@@ -47,7 +47,7 @@
 
 ## **Sound effects**
 
-          The developers add sound effects in each button such as; clear, split, start, and reset. 
+          The developers added sound effects in each button such as; clear, split, start, and reset. 
  
           Clear – “Daddy chill”
           Split – “Super Mario sf’
