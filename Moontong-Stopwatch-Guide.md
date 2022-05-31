@@ -50,7 +50,7 @@
           The developers added sound effects in each button such as; clear, split, start, and reset. 
  
           Clear – “Daddy chill”
-          Split – “Super Mario sfx’
+          Split – “Super Mario sfx"
           Start – “ticking sound”
           Stop  – “tahp-tahp”
           Reset - “UwU”
