@@ -61,14 +61,14 @@
 "/410/36">
 </p>
           
-**Clear button** – clears the recorded laps.
+**Clear button** – Clears the recorded laps.
 
 **Split button** - When the split time button is touched while the watch is operating, the total elapsed time is recorded, but the elapsed time to 
                that point is read.
 
-**Start button** – when the start button is touched the stopwatch start counting.
+**Start button** – When the start button is touched the stopwatch start counting.
 
-**Stop button** – stops the stopwatch from counting.
+**Stop button** – Stops the stopwatch from counting.
 
-**Reset button** – resets the time.
+**Reset button** – Resets the time.
                      
